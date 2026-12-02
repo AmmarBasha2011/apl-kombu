@@ -24,7 +24,7 @@ pip install kombu
 
 ## الكلمات اللي بتضيفها
 
-**1017 عنصراً عربياً** (الدوال: 890، الثوابت: 127).
+**1016 عنصراً عربياً** (الدوال: 889، الثوابت: 127).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -105,7 +105,6 @@ pip install kombu
 | `كومبو_اسينتشروناوس_اوس_كونيكتيون_اسينك_كونيكتيون` | `kombu.asynchronous.aws.connection.AsyncConnection` | دالة |
 | `كومبو_اسينتشروناوس_اوس_كونيكتيون_اسينك_كونيكتيون_جلب_هتب_كونيكتيون` | `kombu.asynchronous.aws.connection.AsyncConnection.get_http_connection` | دالة |
 | `كومبو_اسينتشروناوس_اوس_كونيكتيون_ميساج_فروم_هيديرس` | `kombu.asynchronous.aws.connection.message_from_headers` | دالة |
-| `كومبو_اسينتشروناوس_اوس_يكست_بوتو_كور_خطأ` | `kombu.asynchronous.aws.ext.BotoCoreError` | دالة |
 | `كومبو_اسينتشروناوس_اوس_يكست_جلب_سيرت_مسار` | `kombu.asynchronous.aws.ext.get_cert_path` | دالة |
 | `كومبو_اسينتشروناوس_تيمير_إلى_تيميستامب` | `kombu.asynchronous.timer.to_timestamp` | دالة |
 | `كومبو_اسينتشروناوس_تيمير_تيمير` | `kombu.asynchronous.timer.Timer` | دالة |

@@ -86,7 +86,6 @@ KOMBU_FUNCS = {
     "كومبو_اسينتشروناوس_اوس_كونيكتيون_اسينك_كونيكتيون": "kombu.asynchronous.aws.connection.AsyncConnection",
     "كومبو_اسينتشروناوس_اوس_كونيكتيون_اسينك_كونيكتيون_جلب_هتب_كونيكتيون": "kombu.asynchronous.aws.connection.AsyncConnection.get_http_connection",
     "كومبو_اسينتشروناوس_اوس_كونيكتيون_ميساج_فروم_هيديرس": "kombu.asynchronous.aws.connection.message_from_headers",
-    "كومبو_اسينتشروناوس_اوس_يكست_بوتو_كور_خطأ": "kombu.asynchronous.aws.ext.BotoCoreError",
     "كومبو_اسينتشروناوس_اوس_يكست_جلب_سيرت_مسار": "kombu.asynchronous.aws.ext.get_cert_path",
     "كومبو_اسينتشروناوس_تيمير_إلى_تيميستامب": "kombu.asynchronous.timer.to_timestamp",
     "كومبو_اسينتشروناوس_تيمير_تيمير": "kombu.asynchronous.timer.Timer",
